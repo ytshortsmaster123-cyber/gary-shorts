@@ -1,0 +1,23 @@
+# What happens if... topic list. Take the first line that does not start with "used". Hints after the bar are leads to CHECK, not facts.
+used 2026-12-26 | What if you never slept again? | day by day, Randy Gardner
+What if you had hiccups that never stopped? | year by year; Charles Osborne, decades of hiccups
+What if the Moon disappeared tonight? | hour by hour then years; tides, dark nights, Earth's tilt
+What if you stayed in bed for 60 days? | day by day; space agencies pay volunteers for bed rest studies
+What if you lived in a cave with no clock? | day by day; Michel Siffre lost track of time
+What if you only cracked the knuckles on one hand? | decades; Donald Unger's own experiment
+What if you only drank soda? | week by week; teeth, sugar per can, keep weight out of it
+What if Earth stopped spinning? | second by second; wind, one very long day
+What if you never washed your hands again? | day by day; germs, Semmelweis
+What if you could never forget anything? | highly superior autobiographical memory
+What if you ate way too many carrots? | week by week; skin really turns orange
+What if you never cut your nails? | year by year; longest fingernails record
+What if you held in every sneeze? | seconds; sneeze speed, documented throat injury, keep it light
+What if you lived underwater for 100 days? | day by day; real long stays in undersea labs
+What if you sat in the quietest room on Earth? | minute by minute; anechoic chambers
+What if the internet shut off for a week? | day by day; real country-wide or cable outages
+What if you never brushed your teeth again? | hour, week, year
+What if you moved to space for a year? | day by day; Scott Kelly twin study
+What if every bee disappeared? | season by season; which foods really need bees
+What if everyone on Earth jumped at once? | seconds; the real maths is hilariously small
+What if you never went outside again? | week by week; vitamin D, light, submarine crews
+What if you stopped blinking? | second by second; how much of the day your eyes are shut

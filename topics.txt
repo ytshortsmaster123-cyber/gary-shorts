@@ -1,6 +1,6 @@
 # What happens if... topic list. Take the first line that does not start with "used". Hints after the bar are leads to CHECK, not facts.
 used 2026-12-26 | What if you never slept again? | day by day, Randy Gardner
-What if you had hiccups that never stopped? | year by year; Charles Osborne, decades of hiccups
+used 2026-12-27 | What if you had hiccups that never stopped? | year by year; Charles Osborne, decades of hiccups
 What if the Moon disappeared tonight? | hour by hour then years; tides, dark nights, Earth's tilt
 What if you stayed in bed for 60 days? | day by day; space agencies pay volunteers for bed rest studies
 What if you lived in a cave with no clock? | day by day; Michel Siffre lost track of time

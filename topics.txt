@@ -3,7 +3,7 @@ used 2026-12-26 | What if you never slept again? | day by day, Randy Gardner
 used 2026-12-27 | What if you had hiccups that never stopped? | year by year; Charles Osborne, decades of hiccups
 used 2026-12-27 | What if the Moon disappeared tonight? | hour by hour then years; tides, dark nights, Earth's tilt
 used 2026-12-28 | What if you stayed in bed for 60 days? | day by day; space agencies pay volunteers for bed rest studies
-What if you lived in a cave with no clock? | day by day; Michel Siffre lost track of time
+used 2026-12-28 | What if you lived in a cave with no clock? | day by day; Michel Siffre lost track of time
 What if you only cracked the knuckles on one hand? | decades; Donald Unger's own experiment
 What if you only drank soda? | week by week; teeth, sugar per can, keep weight out of it
 What if Earth stopped spinning? | second by second; wind, one very long day

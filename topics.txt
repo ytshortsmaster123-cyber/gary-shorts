@@ -5,7 +5,7 @@ used 2026-12-27 | What if the Moon disappeared tonight? | hour by hour then year
 used 2026-12-28 | What if you stayed in bed for 60 days? | day by day; space agencies pay volunteers for bed rest studies
 used 2026-12-28 | What if you lived in a cave with no clock? | day by day; Michel Siffre lost track of time
 used 2026-12-28 | What if you only cracked the knuckles on one hand? | decades; Donald Unger's own experiment
-What if you only drank soda? | week by week; teeth, sugar per can, keep weight out of it
+used 2026-12-29 | What if you only drank soda? | week by week; teeth, sugar per can, keep weight out of it
 What if Earth stopped spinning? | second by second; wind, one very long day
 What if you never washed your hands again? | day by day; germs, Semmelweis
 What if you could never forget anything? | highly superior autobiographical memory

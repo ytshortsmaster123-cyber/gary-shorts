@@ -10,7 +10,7 @@ used 2026-12-29 | What if Earth stopped spinning? | second by second; wind, one 
 used 2026-12-29 | What if you never washed your hands again? | day by day; germs, Semmelweis
 used 2026-12-30 | What if you could never forget anything? | highly superior autobiographical memory
 used 2026-12-30 | What if you ate way too many carrots? | week by week; skin really turns orange
-What if you never cut your nails? | year by year; longest fingernails record
+used 2026-12-30 | What if you never cut your nails? | year by year; longest fingernails record
 What if you held in every sneeze? | seconds; sneeze speed, documented throat injury, keep it light
 What if you lived underwater for 100 days? | day by day; real long stays in undersea labs
 What if you sat in the quietest room on Earth? | minute by minute; anechoic chambers
